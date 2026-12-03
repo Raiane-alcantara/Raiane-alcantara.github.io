@@ -24,6 +24,7 @@ const VIDEOS = [
   vid("vanta-sneaker-spec-ad", "VANTA running sneaker: AI product ad with motion graphics (spec ad)", "ai"),
   vid("talking-head-reel-1", "Talking-head reel for social media", "reels"),
   vid("talking-head-reel-2", "Podcast-style talking-head reel", "reels"),
+  vid("soccer-talent-tour-youtube-edit", "Soccer talent tour: YouTube talking-head edit with map and network animations", "youtube", false),
   vid("lake-tahoe-geography", "Lake Tahoe: geography YouTube video with 3D maps and motion graphics", "youtube", false),
   vid("animated-psychology-explainer", "Hand-drawn animated psychology explainer for YouTube", "youtube", false),
   vid("boxing-documentary-sample", "Boxing documentary sample: Ryan Garcia vs Tank Davis (Spanish)", "youtube", false),
