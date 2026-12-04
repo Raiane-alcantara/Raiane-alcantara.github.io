@@ -2,15 +2,16 @@
 (() => {
   const CATS = [
     { id: "all", nome: "All work" },
-    { id: "reels", nome: "Reels & Social" },
     { id: "youtube", nome: "YouTube" },
     { id: "documentary", nome: "Documentary" },
-    { id: "motion", nome: "Motion Graphics" },
-    { id: "business", nome: "Brand & Business" },
-    { id: "ai", nome: "AI Video" },
-    { id: "design", nome: "Brand Design" },
+    { id: "motion", nome: "Maps & Motion" },
+    { id: "reels", nome: "Shorts & Reels" },
   ];
-  const itens = (typeof VIDEOS !== "undefined" ? VIDEOS : []).map((it) => ({ ...it, cat: it.categoria }));
+  // Nicho (03/12/2026): IA, marca/negócios e design ficam fora da página (continuam no videos.js).
+  const ORDEM = CATS.map((c) => c.id);
+  const itens = (typeof VIDEOS !== "undefined" ? VIDEOS : []).map((it) => ({ ...it, cat: it.categoria }))
+    .filter((it) => ORDEM.includes(it.cat))
+    .sort((a, b) => ORDEM.indexOf(a.cat) - ORDEM.indexOf(b.cat));
 
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
